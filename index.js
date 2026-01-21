@@ -12,6 +12,12 @@ app.get('/home',(req, res)=> {
 app.get('/about',(req, res)=> {
     res.send('hello , this is the backend about page');
 })
+app.get('/course',(req, res)=> {
+    res.send('hello , this is the backend course page');
+})
+app.get('/bootcamp',(req, res)=> {
+    res.send('hello , this is the backend Bootcamp page');
+})
 
 app.listen(PORT , ()=> {
     console.log(`server is runnging on http:://localhost:${PORT}`);  
