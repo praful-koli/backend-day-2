@@ -1,0 +1,6 @@
+Day-2 
+ Program server to repnse to users ✅
+ Deploy server ✅
+ Understanding what are APIs. ❌
+ What is REST API. ❌
+ Creationg mini Project with Rest API ❌
